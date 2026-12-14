@@ -1,0 +1,17 @@
+arch,strategy,backend,precision,input,B,h,tile,alloc_MB,reserved_MB,step_ms,status,repeats
+vgg16,conv,cuDNN,FP32,256x512,8,,,4424.0,6888.0,496.8,ok,2
+vgg16,ckpt,cuDNN,FP32,256x512,8,,,4969.0,5732.0,583.1,ok,2
+vgg16,strips,native,FP32,256x512,8,64,,2988.0,4412.0,673.4,ok,2
+vgg16,tiles,native,FP32,256x512,8,,64x64,2988.0,3494.0,775.4,ok,2
+vgg16,conv,cuDNN,FP32,256x512,16,,,5967.0,8378.0,792.0,ok,2
+vgg16,ckpt,cuDNN,FP32,256x512,16,,,5967.0,8550.0,910.5,ok,2
+vgg16,strips,native,FP32,256x512,16,64,,3379.0,4496.0,1213.3,ok,2
+vgg16,tiles,native,FP32,256x512,16,,64x64,3284.0,4168.0,1414.8,ok,2
+vgg16,conv,cuDNN,FP32,512x1024,4,,,5682.0,6940.0,1383.3,ok,2
+vgg16,ckpt,cuDNN,FP32,512x1024,4,,,4783.0,6282.0,1602.8,ok,2
+vgg16,strips,native,FP32,512x1024,4,64,,3635.0,4282.0,1691.9,ok,2
+vgg16,tiles,native,FP32,512x1024,4,,64x64,3636.0,4368.0,1828.0,ok,2
+vgg16,conv,cuDNN,FP32,1024x2048,1,,,5330.0,6560.0,1477.2,ok,2
+vgg16,ckpt,cuDNN,FP32,1024x2048,1,,,4557.0,5426.0,1701.0,ok,2
+vgg16,strips,native,FP32,1024x2048,1,64,,3282.0,4288.0,1836.5,ok,2
+vgg16,tiles,native,FP32,1024x2048,1,,64x64,3283.0,4350.0,2394.7,ok,2

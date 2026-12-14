@@ -1,0 +1,2 @@
+comparison,mean_diff_pp,ci95_pp,P,TOST_P_exploratory,one_test_image_pp
+"SSCNN vs conventional (seed-averaged, 5 splits)",-0.47,-5.60 to 4.67,0.813,0.227,3.2

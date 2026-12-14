@@ -1,0 +1,33 @@
+arch,input,precision,strategy,backend,h,rel_out,max_abs_out,rel_grad
+resnet18,256x512,float64,strips,cuDNN,64,0.0,0.0,0.0
+resnet18,256x512,float64,tiles,cuDNN,"(64, 64)",0.0,0.0,0.0
+resnet18,256x512,float64,strips,native,64,0.0,0.0,4.711798225892627e-12
+resnet18,256x512,float64,tiles,native,"(64, 64)",0.0,0.0,4.6825373439807194e-12
+resnet18,251x509,float64,strips,cuDNN,64,0.0,0.0,0.0
+resnet18,251x509,float64,tiles,cuDNN,"(64, 64)",0.0,0.0,0.0
+resnet18,251x509,float64,strips,native,64,0.0,0.0,4.353692319852831e-12
+resnet18,251x509,float64,tiles,native,"(64, 64)",0.0,0.0,5.332004369279497e-12
+resnet50,256x512,float64,strips,cuDNN,64,0.0,0.0,1.916627447029473e-11
+resnet50,256x512,float64,tiles,cuDNN,"(64, 64)",0.0,0.0,1.918332333261663e-11
+resnet50,256x512,float64,strips,native,64,0.0,0.0,7.759350106884e-11
+resnet50,256x512,float64,tiles,native,"(64, 64)",0.0,0.0,3.870552489626533e-11
+resnet50,251x509,float64,strips,cuDNN,64,0.0,0.0,2.5033974459381936e-12
+resnet50,251x509,float64,tiles,cuDNN,"(64, 64)",0.0,0.0,1.5301431816467222e-16
+resnet50,251x509,float64,strips,native,64,0.0,0.0,2.409098441569224e-11
+resnet50,251x509,float64,tiles,native,"(64, 64)",0.0,0.0,2.451831966621132e-11
+densenet121,256x512,float64,strips,cuDNN,64,0.0,0.0,5.0247948163439915e-12
+densenet121,256x512,float64,tiles,cuDNN,"(64, 64)",0.0,0.0,6.133969611438899e-16
+densenet121,256x512,float64,strips,native,64,0.0,0.0,1.4392192949561067e-12
+densenet121,256x512,float64,tiles,native,"(64, 64)",0.0,0.0,5.203245386636857e-12
+densenet121,251x509,float64,strips,cuDNN,64,0.0,0.0,7.539505114470551e-17
+densenet121,251x509,float64,tiles,cuDNN,"(64, 64)",0.0,0.0,4.94048682173065e-12
+densenet121,251x509,float64,strips,native,64,0.0,0.0,5.295432495278085e-12
+densenet121,251x509,float64,tiles,native,"(64, 64)",0.0,0.0,5.670995791018374e-12
+vgg16,256x512,float64,strips,cuDNN,64,0.0,0.0,1.2257251238726614e-18
+vgg16,256x512,float64,tiles,cuDNN,"(64, 64)",0.0,0.0,1.2257251238726614e-18
+vgg16,256x512,float64,strips,native,64,0.0,0.0,2.3939897377507818e-21
+vgg16,256x512,float64,tiles,native,"(64, 64)",0.0,0.0,1.4730127924703074e-12
+vgg16,251x509,float64,strips,cuDNN,64,0.0,0.0,0.0
+vgg16,251x509,float64,tiles,cuDNN,"(64, 64)",0.0,0.0,0.0
+vgg16,251x509,float64,strips,native,64,0.0,0.0,0.0
+vgg16,251x509,float64,tiles,native,"(64, 64)",0.0,0.0,1.0162076041764223e-11

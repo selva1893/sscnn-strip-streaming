@@ -1,0 +1,4 @@
+arch,S_G,analytic_o_G,receptive_field_rows,smallest_exact_overlap,forward_invalid_output_rows,forward_invalid_input_px,backward_invalid_input_px
+resnet18,4,42,43,42,5,20,7
+resnet50,4,34,35,34,4,16,7
+densenet121,4,58,59,58,7,28,7

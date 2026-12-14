@@ -1,0 +1,7 @@
+comparison,mean_diff_pp,ci95_pp,d_z,P,TOST_P_exploratory,P_Holm
+"SSCNN vs ResNet-18, frozen BN, conventional",-0.0,-4.42 to 4.42,-0.0,1.0,0.139,1.0
+SSCNN vs ResNet-18 (standard),-1.89,-5.18 to 1.39,-1.08,0.184,,1.0
+SSCNN vs EfficientNet-B0,10.48,-20.78 to 41.74,0.63,0.405,,1.0
+SSCNN vs Tile streaming (64 x 64),-1.52,-10.02 to 6.98,-0.34,0.646,,1.0
+SSCNN vs 1D CNN,-4.26,-13.71 to 5.20,-0.84,0.279,,1.0
+SSCNN vs 1D ResNet,-2.37,-13.77 to 9.03,-0.39,0.595,,1.0

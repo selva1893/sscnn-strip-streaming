@@ -1,0 +1,8 @@
+model,acc_mean,acc_sd,ci95,sens,spec,peak_MB,epoch_s
+"SSCNN (strips, h = 64)",94.4,3.8,89.7 to 99.2,0.87,0.99,886,1.26
+"ResNet-18, frozen BN, conventional",94.4,3.0,90.7 to 98.1,0.89,0.98,1407,0.84
+ResNet-18 (standard),96.3,3.4,92.1 to 100.5,0.94,0.98,1406,0.88
+EfficientNet-B0,83.9,12.9,67.9 to 99.9,0.88,0.82,3917,1.5
+Tile streaming (64 x 64),95.9,5.7,88.8 to 103.0,0.93,0.98,831,1.9
+1D CNN,98.7,1.8,96.4 to 100.9,1.0,0.98,328,0.02
+1D ResNet,96.8,5.8,89.6 to 104.0,0.99,0.96,331,0.03

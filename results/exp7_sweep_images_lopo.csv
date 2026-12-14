@@ -1,0 +1,15 @@
+fold,model,test_listeners,n_train,n_val,n_test,acc,sens,spec,peak_MB,epoch_s
+0,"SSCNN (strips, native)",earh:h1 + earndb:N2,948.0,149.0,164.0,1.0,1.0,1.0,1757.0,101.1
+0,Conventional (frozen BN),earh:h1 + earndb:N2,948.0,149.0,164.0,1.0,1.0,1.0,4058.0,56.7
+1,"SSCNN (strips, native)",earh:h2 + earndb:N3,932.0,180.0,149.0,0.9932885906040269,0.979591836734694,1.0,1756.0,99.9
+1,Conventional (frozen BN),earh:h2 + earndb:N3,932.0,180.0,149.0,1.0,1.0,1.0,4058.0,55.5
+2,"SSCNN (strips, native)",earh:h3 + earndb:N4,917.0,164.0,180.0,1.0,1.0,1.0,1754.0,98.3
+2,Conventional (frozen BN),earh:h3 + earndb:N4,917.0,164.0,180.0,1.0,1.0,1.0,4058.0,54.9
+3,"SSCNN (strips, native)",earh:h4 + earndb:N5,905.0,192.0,164.0,1.0,1.0,1.0,1756.0,97.0
+3,Conventional (frozen BN),earh:h4 + earndb:N5,905.0,192.0,164.0,1.0,1.0,1.0,4060.0,53.8
+4,"SSCNN (strips, native)",earh:h5 + earndb:N6,925.0,144.0,192.0,0.9895833333333334,0.9782608695652174,1.0,1754.0,98.9
+4,Conventional (frozen BN),earh:h5 + earndb:N6,925.0,144.0,192.0,1.0,1.0,1.0,4058.0,55.0
+5,"SSCNN (strips, native)",earh:h6 + earndb:N7,917.0,200.0,144.0,1.0,1.0,1.0,1755.0,98.6
+5,Conventional (frozen BN),earh:h6 + earndb:N7,917.0,200.0,144.0,1.0,1.0,1.0,4058.0,54.7
+6,"SSCNN (strips, native)",earh:h7 + earndb:N8,897.0,164.0,200.0,1.0,1.0,1.0,2003.0,96.1
+6,Conventional (frozen BN),earh:h7 + earndb:N8,897.0,164.0,200.0,1.0,1.0,1.0,4308.0,53.6

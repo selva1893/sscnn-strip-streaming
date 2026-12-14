@@ -1,0 +1,17 @@
+arch,strategy,backend,precision,input,B,h,tile,alloc_MB,reserved_MB,step_ms,status,repeats
+resnet18,conv,cuDNN,FP32,256x512,16,,,1133,1318,127.3,ok,3
+resnet18,ckpt,cuDNN,FP32,256x512,16,,,1031,1192,155.1,ok,3
+resnet18,strips,native,FP32,256x512,16,64,,610,756,251.5,ok,3
+resnet18,tiles,native,FP32,256x512,16,,64x64,555,724,505.8,ok,3
+resnet18,tiles,native,FP32,256x512,16,,128x128,558,624,248.8,ok,3
+resnet18,tiles,native,FP32,256x512,16,,192x192,580,676,229.9,ok,3
+resnet18,tiles,native,FP32,256x512,16,,128x256,555,674,211.9,ok,3
+resnet18,tiles,native,FP32,256x512,16,,256x256,713,822,172.7,ok,3
+resnet18,conv,cuDNN,FP32,512x1024,4,,,1175,1504,195.3,ok,3
+resnet18,ckpt,cuDNN,FP32,512x1024,4,,,1031,1184,240.0,ok,3
+resnet18,strips,native,FP32,512x1024,4,64,,602,662,298.6,ok,3
+resnet18,tiles,native,FP32,512x1024,4,,64x64,600,782,963.8,ok,3
+resnet18,tiles,native,FP32,512x1024,4,,128x128,600,754,328.4,ok,3
+resnet18,tiles,native,FP32,512x1024,4,,192x192,603,766,280.0,ok,3
+resnet18,tiles,native,FP32,512x1024,4,,128x256,603,662,284.5,ok,3
+resnet18,tiles,native,FP32,512x1024,4,,256x256,603,770,258.0,ok,3

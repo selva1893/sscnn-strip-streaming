@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "SSCNN: strip-based streaming CNN training (code and data)"
+type: software
+license: MIT
+authors:
+  - given-names: Selvaganesh
+    family-names: N
+    affiliation: "Sri Venkateswara College of Engineering, Sriperumbudur, Tamil Nadu, India"
+  - given-names: Shanthi
+    family-names: D
+    affiliation: "PSNA College of Engineering and Technology, Dindigul, Tamil Nadu, India"
+version: "1.0"
+date-released: "2026-12-14"
+preferred-citation:
+  type: article
+  title: "Memory-Efficient Convolutional Neural Network Training by Strip-Based Streaming with Application to Auditory Brainstem Response Classification"
+  authors:
+    - given-names: Selvaganesh
+      family-names: N
+    - given-names: Shanthi
+      family-names: D
+  journal: "Traitement du Signal"
+  year: 2026
